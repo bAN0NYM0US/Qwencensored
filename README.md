@@ -23,11 +23,11 @@ Every release in this repository is quantized using a custom **Q3_K_XL** hybrid 
 
 | Model Name | Base Architecture | Parameters | Modality | Quantization | Est. Size / VRAM | Links |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Qwen Image 2.1 7B** | Qwen-Image 2.1 | 7B | Image / Multimodal | `Q3_K_XL` (Q5 Layers) | ~4.2 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-7B/resolve/main/Qwen-Image-2.1-7B-Uncensored-Q3_K_XL.gguf?download=true) |
-| **Wan2.2 14B** | Wan 2.2 | 14B | Video / Generation | `Q3_K_XL` (Q5 Layers) | ~9.8 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Wan2.2-14B/resolve/main/Wan2.2-14B-Uncensored-Q3_K_XL.gguf?download=true) |
-| **Qwopus 3.5 9B** | Qwen 3.5 (Opus-tuned) | 9B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~5.5 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwopus3.5-9B/resolve/main/Qwopus3.5-9B-Uncensored-Q3_K_XL.gguf?download=true) |
-| **Qwopus 3.8 27B** | Qwen 3.8 (Opus-tuned) | 27B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~15.8 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwopus3.8-27B/resolve/main/Qwopus3.8-27B-Uncensored-Q3_K_XL.gguf?download=true) |
-| **Qwen 4 35B A3B** | Qwen 4 (MoE) | 35B (3B Active) | Text / Agentic | `Q3_K_XL` (Q5 Layers) | ~?.? GB | [Hugging Face](#) |a
+| **Qwen Image 2.1 7B** | Qwen-Image 2.1 | 7B | Image / Multimodal | `Q3_K_XL` (Q5 Layers) | ~5 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-7B/resolve/main/Qwen-Image-2.1-7B-Uncensored-Q3_K_XL.gguf?download=true) |
+| **Wan2.2 14B** | Wan 2.2 | 14B | Video / Generation | `Q3_K_XL` (Q5 Layers) | ~10 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Wan2.2-14B/resolve/main/Wan2.2-14B-Uncensored-Q3_K_XL.gguf?download=true) |
+| **Qwopus 3.5 9B** | Qwen 3.5 (Opus-tuned) | 9B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~6 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwopus3.5-9B/resolve/main/Qwopus3.5-9B-Uncensored-Q3_K_XL.gguf?download=true) |
+| **Qwopus 3.8 27B** | Qwen 3.8 (Opus-tuned) | 27B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~16 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwopus3.8-27B/resolve/main/Qwopus3.8-27B-Uncensored-Q3_K_XL.gguf?download=true) |
+| **Qwen 4 35B A3B** | Qwen 4 (MoE) | 35B (3B Active) | Text / Agentic | `Q3_K_XL` (Q5 Layers) | ~36 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwen4-35B-A3B/resolve/main/Qwen4-35B-A3B-Uncensored-Q3_K_XL.gguf?download=true) |
 
 ---
 
