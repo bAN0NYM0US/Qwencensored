@@ -1,6 +1,15 @@
+![Qwencensored Banner](https://i.imgur.com/RFRfeJG.png)
 # Qwencensored
-
 > **Un**filtered. **Un**restricted. **Qwen**censored.
+
+[![Models: Qwen Family](https://img.shields.io/badge/Models-Qwen%20Family-615CED?style=flat-square&logo=alibabacloud&logoColor=white)](https://huggingface.co/Qwen)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Model%20Collection-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/)
+[![Formats](https://img.shields.io/badge/Formats-GGUF%20%7C%20MLX-2B2B2B?style=flat-square)](#)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@YOUR_CHANNEL)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE_CODE)
+[![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg?style=flat-square)](LICENSE)
+
+---
 
 Welcome to **Qwencensored**—a centralized repository and release hub for abliterated, fine-tuned, and uncensored variants of the Qwen and Wan model families. 
 
@@ -14,13 +23,11 @@ Every release in this repository is quantized using a custom **Q3_K_XL** hybrid 
 
 | Model Name | Base Architecture | Parameters | Modality | Quantization | Est. Size / VRAM | Links |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Qwen Image 2.1 7B** | Qwen-Image 2.1 | 7B | Image / Multimodal | `Q3_K_XL` (Q5 Layers) | ~3.6 GB | [Hugging Face](#) • [GGUF](#) |
-| **Wan2.2 14B** | Wan 2.2 | 14B | Video / Generation | `Q3_K_XL` (Q5 Layers) | ~6.8 GB | [Hugging Face](#) • [GGUF](#) |
-| **Qwopus 3.5 9B** | Qwen 3.5 (Opus-tuned) | 9B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~4.5 GB | [Hugging Face](#) • [GGUF](#) |
-| **Qwopus 3.8 27B** | Qwen 3.8 (Opus-tuned) | 27B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~12.8 GB | [Hugging Face](#) • [GGUF](#) |
-| **Qwen 4 35B A3B** | Qwen 4 (MoE) | 35B (3B Active) | Text / Agentic | `Q3_K_XL` (Q5 Layers) | ~16.2 GB | [Hugging Face](#) • [GGUF](#) |
-
-*(Replace `#` placeholders with your actual Hugging Face or release URLs.)*
+| **Qwen Image 2.1 7B** | Qwen-Image 2.1 | 7B | Image / Multimodal | `Q3_K_XL` (Q5 Layers) | ~4.2 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-7B/resolve/main/Qwen-Image-2.1-7B-Uncensored-Q3_K_XL.gguf?download=true) |
+| **Wan2.2 14B** | Wan 2.2 | 14B | Video / Generation | `Q3_K_XL` (Q5 Layers) | ~9.8 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Wan2.2-14B/resolve/main/Wan2.2-14B-Uncensored-Q3_K_XL.gguf?download=true) |
+| **Qwopus 3.5 9B** | Qwen 3.5 (Opus-tuned) | 9B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~5.5 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwopus3.5-9B/resolve/main/Qwopus3.5-9B-Uncensored-Q3_K_XL.gguf?download=true) |
+| **Qwopus 3.8 27B** | Qwen 3.8 (Opus-tuned) | 27B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~15.8 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwopus3.8-27B/resolve/main/Qwopus3.8-27B-Uncensored-Q3_K_XL.gguf?download=true) |
+| **Qwen 4 35B A3B** | Qwen 4 (MoE) | 35B (3B Active) | Text / Agentic | `Q3_K_XL` (Q5 Layers) | ~?.? GB | [Hugging Face](#) |a
 
 ---
 
