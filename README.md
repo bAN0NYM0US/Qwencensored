@@ -5,8 +5,8 @@
 [![Models: Qwen Family](https://img.shields.io/badge/Models-Qwen%20Family-615CED?style=flat-square&logo=alibabacloud&logoColor=white)](https://huggingface.co/Qwen)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Model%20Collection-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/)
 [![Formats](https://img.shields.io/badge/Formats-GGUF%20%7C%20MLX-2B2B2B?style=flat-square)](#)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@YOUR_CHANNEL)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE_CODE)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@frozennorthproductions)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nW6XkHmd3W)
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg?style=flat-square)](LICENSE)
 
 ---
