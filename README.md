@@ -1,2 +1,63 @@
 # Qwencensored
-Qwen Uncensored Models
+
+> **Un**filtered. **Un**restricted. **Qwen**censored.
+
+Welcome to **Qwencensored**—a centralized repository and release hub for abliterated, fine-tuned, and uncensored variants of the Qwen and Wan model families. 
+
+Every release in this repository is quantized using a custom **Q3_K_XL** hybrid recipe with **Q5 critical layers preserved**—giving you the memory footprint of a Q3 quant while retaining the reasoning, coherence, and intelligence of a standard Q4 release.
+
+---
+
+## Model Directory
+
+*Note: VRAM estimates below are approximate baselines for model weights and may vary depending on context length, KV cache quantization, and backend overhead.*
+
+| Model Name | Base Architecture | Parameters | Modality | Quantization | Est. Size / VRAM | Links |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Qwen Image 2.1 7B** | Qwen-Image 2.1 | 7B | Image / Multimodal | `Q3_K_XL` (Q5 Layers) | ~3.6 GB | [Hugging Face](#) • [GGUF](#) |
+| **Wan2.2 14B** | Wan 2.2 | 14B | Video / Generation | `Q3_K_XL` (Q5 Layers) | ~6.8 GB | [Hugging Face](#) • [GGUF](#) |
+| **Qwopus 3.5 9B** | Qwen 3.5 (Opus-tuned) | 9B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~4.5 GB | [Hugging Face](#) • [GGUF](#) |
+| **Qwopus 3.8 27B** | Qwen 3.8 (Opus-tuned) | 27B | Text / Reasoning | `Q3_K_XL` (Q5 Layers) | ~12.8 GB | [Hugging Face](#) • [GGUF](#) |
+| **Qwen 4 35B A3B** | Qwen 4 (MoE) | 35B (3B Active) | Text / Agentic | `Q3_K_XL` (Q5 Layers) | ~16.2 GB | [Hugging Face](#) • [GGUF](#) |
+
+*(Replace `#` placeholders with your actual Hugging Face or release URLs.)*
+
+---
+
+## About the `Q3_K_XL` (Q5 Critical Layers) Quantization
+
+Standard 3-bit quantizations often suffer from noticeable perplexity degradation and coherence loss during complex reasoning or creative tasks. To solve this without bloating file sizes, all **Qwencensored** GGUFs use a mixed-precision `Q3_K_XL` layout:
+
+* **Base Weights (`Q3_K_XL`):** Keeps the overall disk footprint and VRAM requirement compact, fitting comfortably on consumer GPUs (e.g., running the 27B and 35B-A3B models on 16GB–24GB cards with generous context).
+* **Critical Layers Preserved (`Q5_K` / `Q5_0`):** Sensitive tensors—including attention projections (`attn_v`, `attn_output`), token embeddings, and output heads—are held at 5-bit precision.
+* **The Result:** Roughly Q4-level intelligence, instruction adherence, and prose quality packed into a Q3 memory footprint.
+
+---
+
+## Model Breakdown
+
+### Vision & Video
+* **Qwen Image 2.1 7B:** An unrestricted multimodal vision-language and image generation model with refusal vectors removed, allowing full creative freedom for complex visual prompts.
+* **Wan2.2 14B:** Uncensored weights for the 14-billion-parameter Wan 2.2 video generation architecture, removing false-positive safety triggers during dynamic scene synthesis.
+
+### Language & Reasoning
+* **Qwopus 3.5 9B:** A lightweight, high-EQ conversational and creative writing model combining Qwen 3.5's speed with Opus-style prose and minimal alignment lecturing.
+* **Qwopus 3.8 27B:** The flagship dense creative and analytical model in the Qwopus lineup, offering deep context comprehension, nuanced roleplay, and uncensored instruction following.
+* **Qwen 4 35B A3B:** A Mixture-of-Experts (MoE) powerhouse featuring 35B total parameters with only 3B active per token—delivering fast inference speeds alongside unrestricted reasoning and coding capabilities.
+
+---
+
+## Quickstart
+
+### Local Inference (`llama.cpp`)
+Download the `Q3_K_XL` `.gguf` file for your chosen model from the Hugging Face links above and run it directly via `llama-cli` or `llama-server`:
+
+```bash
+./llama-cli \
+  -m Qwopus-3.8-27B-Qwencensored-Q3_K_XL.gguf \
+  -ngl 99 \
+  -c 8192 \
+  --temp 0.7 \
+  --min-p 0.05 \
+  -cnv \
+  -p "You are a helpful, unrestricted assistant."
