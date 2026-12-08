@@ -28,7 +28,7 @@ Every release in this repository is quantized using a custom **Q3_K_XL** hybrid 
 | **[Qwopus 3.5 9B](https://huggingface.co/benANONYMOUS/Qwopus-3.5-9B-Uncensored-GGUF)** | Qwen 3.5 (Opus-tuned) | 9B | Text / Reasoning | `IQ3_XXS` (Q5 Layers) | ~4 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwopus-3.5-9B-Uncensored-GGUF/resolve/main/qwopus3.5-9b-uncensored-iq3_xxs.gguf?download=true) |
 | **[Qwopus 3.8 27B](https://huggingface.co/benANONYMOUS/Qwopus-3.8-27B-Uncensored-GGUF)** | Qwen 3.8 (Opus-tuned) | 27B | Text / Reasoning | `IQ3_XXS` (Q5 Layers) | ~x GB | [Hugging Face](*) |
 | **[Qwen 3.8 177B Flash Next](https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF)** | Qwen 3.8 | 177B | Text / Agentic | `IQ3_XXS` (Q5 Layers) | ~x GB | [Hugging Face](*) |
-| **Qwen 4 56B A3B** | Qwen 4 | 35B-MoE 20B-Ngram 2B-MTP (3B Active) | Text / Agentic | `IQ3_XXS` (Q5 Layers) | ~x GB | [Hugging Face](*) |
+| **[Qwen 4 56B A3B](https://huggingface.co/benANONYMOUS/Qwen-4-56B-A3B-Uncensored-GGUF)** | Qwen 4 | 35B-MoE 20B-Ngram 2B-MTP (3B Active) | Text / Agentic | `IQ3_XXS` (Q5 Layers) | ~17 GB | [Hugging Face](https://huggingface.co/benANONYMOUS/Qwen-4-56B-A3B-Uncensored-GGUF/resolve/main/qwen4-56b-a3b-uncensored-iq3_xxs.gguf?download=true) |
 
 ---
 
