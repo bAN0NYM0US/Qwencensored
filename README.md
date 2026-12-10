@@ -23,13 +23,13 @@ GGUF3/5 is for everything and MLX3/5 is for Apple.
 
 *Note: VRAM estimates below are approximate baselines for model weights and may vary depending on context length, KV cache quantization, and backend overhead.*
 
-| Model Name | Base Architecture | Parameters | Modality | Quantization | Est. Size / VRAM | GGUF3 | GGUF5 | MLX3 | MLX5 |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[Qwen Image 2.1](https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-7B-Uncensored-GGUF)** | Qwen-Image 2.1 | 8B | Image Generation | `IQ3_XXS` `IQ5_XXS` `MLX 3 Bit` `MLX 5 Bit` | ~3 GB | [IQ3_XXS](https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-7B-Uncensored-GGUF/resolve/main/qwen-image-2.1-7b-uncensored-iq3_xxs.gguf?download=true) | [IQ5_XXS] | [MLX 3 Bit] | [MLX 5 Bit] |
-| **[Wan2.2](https://huggingface.co/benANONYMOUS/Wan-2.2-TI2V-16B-Uncensored-GGUF)** | Wan 2.2 | 17B | Video Generation | `IQ3_XXS` `IQ5_XXS` `MLX 3 Bit` `MLX 5 Bit`  | ~8 GB | [IQ3_XXS](https://huggingface.co/benANONYMOUS/Wan-2.2-TI2V-16B-Uncensored-GGUF/resolve/main/wan2.2-ti2v-16b-uncensored-iq3_xxs.gguf?download=true) | [IQ5_XXS] | [MLX 3 Bit] | [MLX 5 Bit] |
-| **[Qwopus 3.5](https://huggingface.co/benANONYMOUS/Qwopus-3.5-9B-Uncensored-GGUF)** | Qwen 3.5 (Opus-tuned) | 9B | Coding | `IQ3_XXS` `IQ5_XXS` `MLX 3 Bit` `MLX 5 Bit` | ~4 GB | [IQ3_XXS](https://huggingface.co/benANONYMOUS/Qwopus-3.5-9B-Uncensored-GGUF/resolve/main/qwopus3.5-9b-uncensored-iq3_xxs.gguf?download=true) | [IQ5_XXS] | [MLX 3 Bit] | [MLX 5 Bit] |
-| **[Qwen 3.8 Flash Next](https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF)** | Qwen 3.8 | 177B | Agentic | `IQ3_XXS` `IQ5_XXS` `MLX 3 Bit` `MLX 5 Bit` | ~77 GB | [IQ3_XXS (Part 1)](https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF/resolve/main/qwen3.8-flash-next-177b-uncensored-iq3_xxs-00001-of-00002.gguf?download=true) [IQ3_XXS (Part 2)](https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF/resolve/main/qwen3.8-flash-next-177b-uncensored-iq3_xxs-00002-of-00002.gguf?download=true) | [IQ5_XXS] | [MLX 3 Bit] | [MLX 5 Bit] |
-| **[Qwen 4](https://huggingface.co/benANONYMOUS/Qwen-4-56B-A3B-Uncensored-GGUF)** | Qwen 4 | 57B | Agentic | `IQ3_XXS` `IQ5_XXS` `MLX 3 Bit` `MLX 5 Bit` | ~17 GB | [IQ3_XXS](https://huggingface.co/benANONYMOUS/Qwen-4-56B-A3B-Uncensored-GGUF/resolve/main/qwen4-56b-a3b-uncensored-iq3_xxs.gguf?download=true) | [IQ5_XXS] | [MLX 3 Bit] | [MLX 5 Bit] |
+| Model Name | Base Architecture | Parameters | Modality | Quantization | Est. Size / VRAM | Downloads |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Qwen Image 2.1 Turbo** | Qwen-Image 2.1 | 8B | Image Generation | `Q3/5` | ~3 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX) |
+| **Wan2.2 TI2V** | Wan 2.2 | 17B | Video Generation | `Q3/5`  | ~8 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Wan-2.2-TI2V-17B-Uncensored-GGUF.MLX) |
+| **Qwopus 3.5** | Qwen 3.5 (Opus-tuned) | 9B | Coding | `Q3/5` | ~4 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwopus-3.5-9B-Uncensored-GGUF.MLX) |
+| **Qwen 3.8 Flash Next** | Qwen 3.8 | 177B | Agentic | `Q3/5` | ~77 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX) |
+| **Qwen 4 35B A3B** | Qwen 4 | 57B | Agentic | `Q3/5` | ~17 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen-4-56B-A3B-Uncensored-GGUF.MLX) |
 
 ---
 
