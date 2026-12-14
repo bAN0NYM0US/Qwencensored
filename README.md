@@ -25,11 +25,10 @@ GGUF3/5 is for everything and MLX3/5 is for Apple.
 
 | Model Name | Base Architecture | Parameters | Modality | Quantization | Est. Size / VRAM | Downloads |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Qwen Image 2.1 Turbo** | Qwen-Image 2.1 | 8B | Image Generation | `Q3/5` | ~3 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX) |
-| **Wan2.2 TI2V** | Wan 2.2 | 17B | Video Generation | `Q3/5`  | ~8 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Wan-2.2-TI2V-17B-Uncensored-GGUF.MLX) |
-| **Qwopus 3.5** | Qwen 3.5 (Opus-tuned) | 9B | Coding | `Q3/5` | ~4 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwopus-3.5-9B-Uncensored-GGUF.MLX) |
-| **Qwen 3.8 Flash Next** | Qwen 3.8 | 177B | Agentic | `Q3/5` | ~77 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX) |
-| **Qwen 4 35B A3B** | Qwen 4 | 57B | Agentic | `Q3/5` | ~17 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen-4-56B-A3B-Uncensored-GGUF.MLX) |
+| **Qwen Image 2.1 Turbo** | Qwen-Image 2.1 | 8B | Image Generation | `Q3/5` | ~4-6 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX) |
+| **Wan2.2 TI2V** | Wan 2.2 | 17B | Video Generation | `Q3/5`  | ~7-12 GB | [HuggingFace](https://huggingface.co/benANONYMOUS/WAN2.2-TI2V-16B-Uncensored-GGUF.MLX) |
+| **Qwen 3.8 Flash Next** | Qwen 3.8 | 177B | Coding | `Q3/5` | ~X GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX) |
+| **Qwen 4 56B A3B** | Qwen 4 | 57B | Agentic | `Q3/5` | ~X GB | [HuggingFace](https://huggingface.co/benANONYMOUS/Qwen4-56B-A3B-Uncensored-GGUF.MLX) |
 
 ---
 
