@@ -118,6 +118,10 @@ section.container { padding-top: 30px; padding-bottom: 18px; }
 .card h3 { margin: 0 0 6px; font-size: 1.35rem; font-weight: 900; color: var(--white); }
 .card p, .model p { margin: 0; color: var(--rose); }
 .model h4 { margin: 0 0 6px; font-size: 1.15rem; color: var(--white); }
+.model .spec {
+  margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line);
+  font-size: .82rem; line-height: 1.6; color: var(--rose-soft);
+}
 .group { font-size: 1.15rem; letter-spacing: .08em; text-transform: uppercase; color: var(--beige); margin: 28px 0 0; }
 
 /* quantization features */

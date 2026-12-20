@@ -6,7 +6,7 @@
 <title>Qwencensored — Unfiltered. Unrestricted. Qwencensored.</title>
 <meta name="description" content="Qwencensored is a release hub for abliterated, fine-tuned, and uncensored Qwen family models in GGUF and MLX — IQ3_XXS with Q5 critical layers, and full Q5 releases.">
 <link rel="icon" href="assets/banner.jpg">
-<link rel="stylesheet" href="style.css?v=3-white-beige">
+<link rel="stylesheet" href="style.css?v=4-hf-sizes">
 </head>
 <body>
 
@@ -73,19 +73,20 @@
 
 <section id="models" class="container">
   <h2>Model directory</h2>
-  <p class="lede">VRAM estimates are approximate baselines for model weights and may vary
-  with context length, KV-cache quantization, and backend overhead.</p>
+  <p class="lede">File sizes are the exact published weights scanned from Hugging Face
+  (GGUF <code>IQ3_XXS</code> → <code>Q5_K_XL</code>, plus MLX3/MLX5). Runtime VRAM varies with
+  context length, KV-cache quantization, and backend overhead — the weights are the floor, not the ceiling.</p>
   <div class="table-wrap">
   <table>
-    <thead><tr><th>Model</th><th>Base</th><th>Size</th><th>Modality</th><th>Quant</th><th>Est. VRAM</th><th>Download</th></tr></thead>
+    <thead><tr><th>Model</th><th>Base</th><th>Size</th><th>Modality</th><th>Quant</th><th>File sizes</th><th>Download</th></tr></thead>
     <tbody>
-      <tr><td><strong>Qwen Image 2.1 Turbo</strong></td><td>Qwen-Image 2.1</td><td>8B</td><td>Image generation</td><td><code>Q3/5</code></td><td>~4–6 GB</td>
+      <tr><td><strong>Qwen Image 2.1 Turbo</strong></td><td>Qwen-Image 2.1</td><td>8B</td><td>Image generation</td><td><code>Q3/5</code></td><td>GGUF 3.4–5.9 GB · MLX 6.7 / 8.4 GB</td>
         <td><a href="https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX">HuggingFace</a></td></tr>
-      <tr><td><strong>Wan2.2 TI2V</strong></td><td>Wan 2.2</td><td>17B</td><td>Video generation</td><td><code>Q3/5</code></td><td>~7–12 GB</td>
+      <tr><td><strong>Wan2.2 TI2V</strong></td><td>Wan 2.2</td><td>17B</td><td>Video generation</td><td><code>Q3/5</code></td><td>GGUF 6.4–11.8 GB · MLX 7.6 / 11.6 GB</td>
         <td><a href="https://huggingface.co/benANONYMOUS/WAN2.2-TI2V-16B-Uncensored-GGUF.MLX">HuggingFace</a></td></tr>
-      <tr><td><strong>Qwen 3.8 Flash Next</strong></td><td>Qwen 3.8</td><td>177B</td><td>Coding</td><td><code>Q3/5</code></td><td>~X GB</td>
+      <tr><td><strong>Qwen 3.8 Flash Next</strong></td><td>Qwen 3.8</td><td>177B</td><td>Coding</td><td><code>Q3/5</code></td><td>GGUF 88.8–127.0 GB · MLX 81.6 / 125.8 GB</td>
         <td><a href="https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX">HuggingFace</a></td></tr>
-      <tr><td><strong>Qwen 4 56B A3B</strong></td><td>Qwen 4</td><td>57B</td><td>Agentic</td><td><code>Q3/5</code></td><td>~X GB</td>
+      <tr><td><strong>Qwen 4 56B A3B</strong></td><td>Qwen 4</td><td>57B</td><td>Agentic</td><td><code>Q3/5</code></td><td>GGUF 26.8–43.2 GB · MLX 25.2 / 39.1 GB</td>
         <td><a href="https://huggingface.co/benANONYMOUS/Qwen4-56B-A3B-Uncensored-GGUF.MLX">HuggingFace</a></td></tr>
     </tbody>
   </table>
@@ -95,26 +96,36 @@
   <div class="grid">
     <article class="model"><h4>Qwen Image 2.1</h4>
       <p>An unrestricted multimodal vision-language and image generation model with
-      refusal vectors removed, allowing full creative freedom for complex visual prompts.</p></article>
+      refusal vectors removed, allowing full creative freedom for complex visual prompts.</p>
+      <p class="spec"><a href="https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX">Hugging Face</a> · 5,877 downloads · Apache-2.0<br>
+      Base: Qwen/Qwen3-VL-8B-Instruct text encoder (denoiser + VAE separate) · GGUF IQ3_XXS 3.37 GB · Q3_K_XL 4.32 GB · Q5_K_XL 5.88 GB · BF16 16.39 GB · MLX3 6.68 GB · MLX5 8.42 GB</p></article>
     <article class="model"><h4>Wan2.2</h4>
       <p>Uncensored weights for the Wan 2.2 video generation architecture, removing
-      false-positive safety triggers during dynamic scene synthesis.</p></article>
+      false-positive safety triggers during dynamic scene synthesis.</p>
+      <p class="spec"><a href="https://huggingface.co/benANONYMOUS/WAN2.2-TI2V-16B-Uncensored-GGUF.MLX">Hugging Face</a> · 4,888 downloads · Apache-2.0 · Uncensored V10<br>
+      Base: Phr00t/WAN2.2-14B-Rapid-AllInOne · text-to-video + image-to-video (ComfyUI) · GGUF IQ3_XXS 6.41 GB · Q3_K_XL 8.66 GB · Q5_K_XL 11.75 GB · BF16 32.79 GB · MLX3 7.56 GB · MLX5 11.60 GB</p></article>
   </div>
 
   <h3 class="group">Language &amp; reasoning</h3>
   <div class="grid">
     <article class="model"><h4>Qwopus 3.5 9B</h4>
       <p>A lightweight, high-EQ conversational and creative writing model combining
-      Qwen 3.5's speed with Opus-style prose and minimal alignment lecturing.</p></article>
+      Qwen 3.5's speed with Opus-style prose and minimal alignment lecturing.</p>
+      <p class="spec">Hugging Face release pending — no published file sizes yet.</p></article>
     <article class="model"><h4>Qwopus 3.8 27B</h4>
       <p>The flagship dense creative and analytical model in the Qwopus lineup —
-      deep context comprehension, nuanced roleplay, uncensored instruction following.</p></article>
+      deep context comprehension, nuanced roleplay, uncensored instruction following.</p>
+      <p class="spec">Hugging Face release pending — no published file sizes yet.</p></article>
     <article class="model"><h4>Qwen 3.8 Flash Next 177B</h4>
       <p>A Mixture-of-Experts heavyweight: 177B total, 125B MoE, 51B Ngram, 6B active
-      per token — fast inference with unrestricted reasoning and coding.</p></article>
+      per token — fast inference with unrestricted reasoning and coding.</p>
+      <p class="spec"><a href="https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX">Hugging Face</a> · 15,113 downloads · Qwen Community License 1.0<br>
+      Base: Qwen/Qwen3.8-Flash-Next · multimodal (image-text-to-text) · GGUF IQ3_XXS 88.79 GB · Q3_K_XL 93.13 GB · Q5_K_XL 126.97 GB · BF16 354.03 GB · MLX3 81.61 GB · MLX5 125.83 GB</p></article>
     <article class="model"><h4>Qwen 4 56B A3B</h4>
       <p>A Mixture-of-Experts powerhouse: 56B total parameters with only 3B active
-      per token — fast inference with unrestricted reasoning and coding.</p></article>
+      per token — fast inference with unrestricted reasoning and coding.</p>
+      <p class="spec"><a href="https://huggingface.co/benANONYMOUS/Qwen4-56B-A3B-Uncensored-GGUF.MLX">Hugging Face</a> · 6,195 downloads · Apache-2.0<br>
+      HF base_model listed as Qwen/Qwen4-35B-A3B; repo presented as the 56B A3B build · multimodal · GGUF IQ3_XXS 26.84 GB · Q3_K_XL 30.88 GB · Q5_K_XL 43.20 GB · BF16 112.81 GB · MLX3 25.22 GB · MLX5 39.09 GB</p></article>
   </div>
 </section>
 
