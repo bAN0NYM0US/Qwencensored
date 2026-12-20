@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwencensored — Unfiltered. Unrestricted. Qwencensored.</title>
+<meta name="description" content="Qwencensored is a release hub for abliterated, fine-tuned, and uncensored Qwen family models in GGUF and MLX — IQ3_XXS with Q5 critical layers, and full Q5 releases.">
+<link rel="icon" href="assets/banner.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="./">Qwen<span>censored</span></a>
+  <nav>
+    <a href="#models">Models</a>
+    <a href="#quantization">Quantization</a>
+    <a href="#quickstart">Quickstart</a>
+    <a href="https://github.com/bAN0NYM0US/Qwencensored/wiki">Wiki</a>
+    <a href="https://huggingface.co/benANONYMOUS">Hugging Face</a>
+    <a href="https://github.com/bAN0NYM0US/Qwencensored">GitHub</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <img class="banner" src="assets/banner.jpg" alt="Qwencensored banner">
+    <p class="kicker"><span class="redacted">Unfiltered.</span> <span class="redacted">Unrestricted.</span> Qwencensored.</p>
+    <h1>Qwen<span>censored</span></h1>
+    <p class="tagline">A centralized release hub for abliterated, fine-tuned, and
+    uncensored variants of the Qwen family — in GGUF for everything, MLX for Apple.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#models">Browse the models ↓</a>
+      <a class="btn" href="#quickstart">Run one locally</a>
+    </div>
+    <p class="badges" aria-label="Qwencensored badges">
+      <span class="pill pill-violet">Models · Qwen Family</span>
+      <span class="pill pill-yellow">Hugging Face · Model Collection</span>
+      <span class="pill pill-dark">Formats · GGUF | MLX</span>
+    </p>
+  </div>
+</section>
+
+<main>
+<section id="releases" class="container">
+  <h2>Four releases per model. Two bit-widths.</h2>
+  <p class="lede">Every model in this repository ships in two flavors — <strong>3</strong> and
+  <strong>5</strong> — each in GGUF (for everything) and MLX (for Apple).</p>
+  <div class="grid">
+    <article class="card">
+      <h3>IQ3_XXS <span class="sub">3-bit, hybrid</span></h3>
+      <p>Custom <code>IQ3_XXS</code> recipe with <strong>Q5 critical layers preserved</strong> —
+      the memory footprint of a Q3 quant while retaining the reasoning, coherence, and
+      intelligence of a standard Q4 release.</p>
+    </article>
+    <article class="card">
+      <h3>IQ5_XXS <span class="sub">5-bit, full</span></h3>
+      <p>The second subset: <code>IQ5_XXS</code> — Q5 precision through <strong>all layers</strong>,
+      for when you have the VRAM and want nothing held back.</p>
+    </article>
+    <article class="card">
+      <h3>GGUF <span class="sub">3 / 5</span></h3>
+      <p>For everything — llama.cpp and the wider GGUF ecosystem, on any GPU rig.</p>
+    </article>
+    <article class="card">
+      <h3>MLX <span class="sub">3 / 5</span></h3>
+      <p>For Apple — optimized for unified-memory Apple silicon Macs.</p>
+    </article>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><i></i></div>
+
+<section id="models" class="container">
+  <h2>Model directory</h2>
+  <p class="lede">VRAM estimates are approximate baselines for model weights and may vary
+  with context length, KV-cache quantization, and backend overhead.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Model</th><th>Base</th><th>Size</th><th>Modality</th><th>Quant</th><th>Est. VRAM</th><th>Download</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Qwen Image 2.1 Turbo</strong></td><td>Qwen-Image 2.1</td><td>8B</td><td>Image generation</td><td><code>Q3/5</code></td><td>~4–6 GB</td>
+        <td><a href="https://huggingface.co/benANONYMOUS/Qwen-Image-2.1-8B-Turbo-Uncensored-GGUF.MLX">HuggingFace</a></td></tr>
+      <tr><td><strong>Wan2.2 TI2V</strong></td><td>Wan 2.2</td><td>17B</td><td>Video generation</td><td><code>Q3/5</code></td><td>~7–12 GB</td>
+        <td><a href="https://huggingface.co/benANONYMOUS/WAN2.2-TI2V-16B-Uncensored-GGUF.MLX">HuggingFace</a></td></tr>
+      <tr><td><strong>Qwen 3.8 Flash Next</strong></td><td>Qwen 3.8</td><td>177B</td><td>Coding</td><td><code>Q3/5</code></td><td>~X GB</td>
+        <td><a href="https://huggingface.co/benANONYMOUS/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX">HuggingFace</a></td></tr>
+      <tr><td><strong>Qwen 4 56B A3B</strong></td><td>Qwen 4</td><td>57B</td><td>Agentic</td><td><code>Q3/5</code></td><td>~X GB</td>
+        <td><a href="https://huggingface.co/benANONYMOUS/Qwen4-56B-A3B-Uncensored-GGUF.MLX">HuggingFace</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3 class="group">Vision &amp; video</h3>
+  <div class="grid">
+    <article class="model"><h4>Qwen Image 2.1</h4>
+      <p>An unrestricted multimodal vision-language and image generation model with
+      refusal vectors removed, allowing full creative freedom for complex visual prompts.</p></article>
+    <article class="model"><h4>Wan2.2</h4>
+      <p>Uncensored weights for the Wan 2.2 video generation architecture, removing
+      false-positive safety triggers during dynamic scene synthesis.</p></article>
+  </div>
+
+  <h3 class="group">Language &amp; reasoning</h3>
+  <div class="grid">
+    <article class="model"><h4>Qwopus 3.5 9B</h4>
+      <p>A lightweight, high-EQ conversational and creative writing model combining
+      Qwen 3.5's speed with Opus-style prose and minimal alignment lecturing.</p></article>
+    <article class="model"><h4>Qwopus 3.8 27B</h4>
+      <p>The flagship dense creative and analytical model in the Qwopus lineup —
+      deep context comprehension, nuanced roleplay, uncensored instruction following.</p></article>
+    <article class="model"><h4>Qwen 3.8 Flash Next 177B</h4>
+      <p>A Mixture-of-Experts heavyweight: 177B total, 125B MoE, 51B Ngram, 6B active
+      per token — fast inference with unrestricted reasoning and coding.</p></article>
+    <article class="model"><h4>Qwen 4 56B A3B</h4>
+      <p>A Mixture-of-Experts powerhouse: 56B total parameters with only 3B active
+      per token — fast inference with unrestricted reasoning and coding.</p></article>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><i></i></div>
+
+<section id="quantization" class="container">
+  <h2>About the <code>IQ3_XXS</code> quantization</h2>
+  <p class="lede">Standard 3-bit quantizations often suffer noticeable perplexity degradation
+  and coherence loss during complex reasoning or creative tasks. The Qwencensored
+  <code>IQ3_XXS</code> layout solves that without bloating file sizes:</p>
+  <div class="features">
+    <article><h3>Base weights — compact</h3>
+      <p><code>IQ3_XXS</code> keeps the disk footprint and VRAM requirement small,
+      fitting consumer GPUs (e.g. the 27B and 35B-A3B models on 16GB–24GB cards
+      with generous context).</p></article>
+    <article><h3>Critical layers — preserved at Q5</h3>
+      <p>Sensitive tensors — attention projections (<code>attn_v</code>, <code>attn_output</code>),
+      token embeddings, and output heads — are held at <code>Q5_K</code> / <code>Q5_0</code> precision.</p></article>
+    <article><h3>The result</h3>
+      <p>Roughly Q4-level intelligence, instruction adherence, and prose quality
+      packed into a Q3 memory footprint.</p></article>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"><i></i></div>
+
+<section id="quickstart" class="container">
+  <h2>Quickstart — llama.cpp</h2>
+  <p class="lede">Download the <code>IQ3_XXS</code> <code>.gguf</code> for your chosen model
+  from the <a href="#models">Hugging Face links above</a> and run it directly via
+  <code>llama-cli</code> or <code>llama-server</code>:</p>
+  <div class="cmd-box">
+<pre><code>./llama-cli \
+  -m Qwopus-3.8-27B-Qwencensored-IQ3_XXS.gguf \
+  -ngl 99 \
+  -c 8192 \
+  --temp 0.7 \
+  --min-p 0.05 \
+  -cnv \
+  -p "You are a helpful, unrestricted assistant."</code></pre>
+    <button class="copy" data-copy="./llama-cli -m Qwopus-3.8-27B-Qwencensored-IQ3_XXS.gguf -ngl 99 -c 8192 --temp 0.7 --min-p 0.05 -cnv -p &quot;You are a helpful, unrestricted assistant.&quot;">Copy command</button>
+  </div>
+  <p class="note">More detail in the <a href="https://github.com/bAN0NYM0US/Qwencensored/wiki">Qwencensored wiki</a>
+  — model directory, quantization notes, and per-model pages.</p>
+</section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <p class="foot-big">UNFILTERED. UNRESTRICTED. <span class="redacted">Qwencensored.</span></p>
+    <nav>
+      <a href="https://github.com/bAN0NYM0US/Qwencensored">GitHub</a> ·
+      <a href="https://github.com/bAN0NYM0US/Qwencensored/wiki">Wiki</a> ·
+      <a href="https://huggingface.co/benANONYMOUS">Hugging Face</a> ·
+      <a href="https://www.youtube.com/@frozennorthproductions">YouTube</a> ·
+      <a href="https://discord.gg/nW6XkHmd3W">Discord</a>
+    </nav>
+    <p class="fine">Qwencensored is an independent project and is not affiliated with
+    Alibaba, the Qwen team, or Hugging Face. Base models remain subject to their
+    upstream licenses — see each model's Hugging Face page. Run responsibly, on your own hardware.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var text = btn.getAttribute('data-copy');
+    function done() {
+      var old = btn.textContent;
+      btn.textContent = 'Copied ✓';
+      setTimeout(function () { btn.textContent = old; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, done);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta); done();
+    }
+  });
+});
+</script>
+</body>
+</html>
